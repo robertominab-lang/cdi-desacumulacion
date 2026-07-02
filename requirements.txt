@@ -1,0 +1,20 @@
+# Dependencias de la app CDI — Plan de Decumulación
+# Instalar con:  pip install -r requirements.txt
+#
+# Núcleo (imprescindibles para que la app funcione)
+streamlit>=1.30
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+plotly>=5.18
+
+# Cifrado de datos de clientes (RGPD). Sin esto, la app guarda en texto plano.
+cryptography>=42.0
+
+# Exportación a PDF (opcional). Tras instalar, ejecutar una vez:
+#   playwright install chromium
+playwright>=1.40
+
+# NOTA: lseg.data (LSEG Workspace) NO se instala con pip; viene con tu
+# instalación de LSEG/Refinitiv Workspace. Si no está, la app funciona igual:
+# los botones "obtener datos desde LSEG" simplemente no aparecen.
