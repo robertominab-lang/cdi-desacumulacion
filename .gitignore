@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.key
+*.enc
+*.json.bak
+.env
+.streamlit/secrets.toml
