@@ -120,7 +120,7 @@ documented in Section 3 of the accompanying paper. Key modeling choices include:
 
 If you use this model, please cite:
 
-> Miñá, R., & [Co-author]. (2026). *A Cashflow-Driven Investment and Endowment
+> Mina, R., & [Co-author]. (2026). *A Cashflow-Driven Investment and Endowment
 > Architecture: Stochastic Dominance over Markowitz in Long-Horizon Wealth
 > Planning.* Working paper. Code available at
 > https://github.com/robertominab-lang/cdi-desacumulacion
